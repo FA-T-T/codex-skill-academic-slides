@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT Image"
+  short_description: "Image-native decks, posters, proofsheets, and architecture diagrams"
+  brand_color: "#2F6F9F"
+  default_prompt: "Use $ppt-image to create an academic deck, poster, proofsheet, or system architecture diagram from the current project."
+policy:
+  allow_implicit_invocation: true
